@@ -7,6 +7,7 @@ body{
 a{
     color:white;
     text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
 
 }
 .Top{
@@ -22,21 +23,21 @@ a{
 }
 .Top-most{
     display: flex;
-    width: 100%;
-    justify-content: space-around;
-    padding: 0 0px;
+    justify-content: space-between;
+    padding: 0 100px;
     
 
 }
 .white-text-header{
     font-weight: bold;
     color: white;
-    flex: 1;
+    font-family: Arial, Helvetica, sans-serif;
 }
 .awesome{
     font-weight: bold;
     font-size: 30px;
     color: white;
+    text-wrap: wrap;
     font-family: Arial, Helvetica, sans-serif;
 }
 .second-bottom{
@@ -53,21 +54,20 @@ a{
     align-items: center;
     background-color: #e5e7eb;
     height: 200px;
-    padding: 50px;
+    padding: 40px 250px;
 
 
 }
 .white-text-footer{
     color: white;
     font-family:Arial, Helvetica, sans-serif;
+    text-wrap: wrap;
 }
 .links{
     display: flex;
     gap: 20px;
 }
-.link1, .link2, .link3{
-    flex: 1;
-}
+
 .Middle{
     display: flex;
     flex-direction: column;
@@ -79,7 +79,7 @@ a{
 .bottom{
     display:flex;
     justify-content: center;
-    padding: 50px;
+    padding: 50px 60px;
 }
 .big-rectangle{
     background-color: #3882f6;
@@ -91,7 +91,7 @@ a{
 .first-sign-up, .second-sign-up{
     background-color: #3882f6;
     border-radius: 7px;
-    width: 95px;
+    width: 105px;
     height: 30px;
     color: white;
     display: flex;
@@ -116,7 +116,7 @@ a{
 .image-seperator{
     display: flex;
     justify-content:space-between;
-    padding: 50px;
+    padding: 50px 100px;
 }
 .text-seperator{
     display:flex;
@@ -140,18 +140,18 @@ a{
 .box-text{
     font-family: Arial, Helvetica, sans-serif;
     max-width: 130px;
-    text-align: center;
+    text-align: justify;
 }
 .quote{
-    font-size: 36px;
+    font-size: 30px;
     font-weight: 300;
     font-family: Helvetica, Arial, sans-serif;
     font-style: italic;
+    text-wrap: wrap;
     color: rgb(131, 129, 129);
 }
 .Thor{
     font-family: Arial, Helvetica, sans-serif;
     font-weight: bold;
-    display: flex;
-    align-content: end;
+    align-self: flex-end;
 }
