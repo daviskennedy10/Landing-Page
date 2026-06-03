@@ -15,8 +15,8 @@ a{
     padding: 30px;
 }
 .box{
-    width: 130px;
-    height: 130px;
+    width: 150px;
+    height: 150px;
     border: 2px solid blue;
     border-radius: 10px;
 
@@ -53,7 +53,7 @@ a{
     justify-content: center;
     align-items: center;
     background-color: #e5e7eb;
-    height: 200px;
+    height: 250px;
     padding: 40px 250px;
 
 
@@ -79,14 +79,19 @@ a{
 .bottom{
     display:flex;
     justify-content: center;
-    padding: 50px 60px;
+    padding: 60px 30px;
+    height: 150px;
 }
 .big-rectangle{
     background-color: #3882f6;
     border-radius: 5px;
     display:flex;
-    padding: 30px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 100px;
     gap: 40px;
+    width: 700px;
+    height: 70px;
 }
 .first-sign-up, .second-sign-up{
     background-color: #3882f6;
@@ -102,6 +107,7 @@ a{
 .second-sign-up{
     border: 2px solid white;
     width: 95px;
+
 }
 .boxes{
     display: flex;
@@ -122,6 +128,7 @@ a{
     display:flex;
     flex-direction: column;
     text-wrap: wrap;
+    width: 400px;
 }
 .action,.sub-action{
     color: white;
@@ -139,8 +146,8 @@ a{
 }
 .box-text{
     font-family: Arial, Helvetica, sans-serif;
-    max-width: 130px;
-    text-align: justify;
+    max-width: 150px;
+    text-align: center;
 }
 .quote{
     font-size: 30px;
